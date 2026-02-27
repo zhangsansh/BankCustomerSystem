@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1286B618-D937-4DDC-A3DA-7F663EC34693}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BankCustomerSystem</RootNamespace>
+    <AssemblyName>BankCustomerSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.3.1\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="Enums.NET, Version=4.0.0.0, Culture=neutral, PublicKeyToken=7ea1c1650d506225, processorArchitecture=MSIL">
+      <HintPath>..\packages\Enums.NET.4.0.1\lib\net45\Enums.NET.dll</HintPath>
+    </Reference>
+    <Reference Include="ExtendedNumerics.BigDecimal, Version=2025.1001.2.129, Culture=neutral, PublicKeyToken=65f1315a45ad8949, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExtendedNumerics.BigDecimal.2025.1001.2.129\lib\net48\ExtendedNumerics.BigDecimal.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=1.4.2.13, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <HintPath>..\packages\SharpZipLib.1.4.2\lib\netstandard2.0\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="IrisSkin4, Version=2006.3.22.45, Culture=neutral, PublicKeyToken=127be25a6db25e07, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Libs\IrisSkin4.dll</HintPath>
+    </Reference>
+    <Reference Include="MathNet.Numerics, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cd8b63ad3d691a37, processorArchitecture=MSIL">
+      <HintPath>..\packages\MathNet.Numerics.Signed.5.0.0\lib\net48\MathNet.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IO.RecyclableMemoryStream, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IO.RecyclableMemoryStream.3.0.0\lib\netstandard2.0\Microsoft.IO.RecyclableMemoryStream.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.Core, Version=2.7.2.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\NPOI.2.7.2\lib\net472\NPOI.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OOXML, Version=2.7.2.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\NPOI.2.7.2\lib\net472\NPOI.OOXML.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXml4Net, Version=2.7.2.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\NPOI.2.7.2\lib\net472\NPOI.OpenXml4Net.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXmlFormats, Version=2.7.2.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\NPOI.2.7.2\lib\net472\NPOI.OpenXmlFormats.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.Fonts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>..\packages\SixLabors.Fonts.1.0.1\lib\netstandard2.0\SixLabors.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.ImageSharp, Version=2.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>..\packages\SixLabors.ImageSharp.2.1.9\lib\net472\SixLabors.ImageSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.5.0.0\lib\net45\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.Cryptography.Pkcs, Version=8.0.0.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Pkcs.8.0.1\lib\net462\System.Security.Cryptography.Pkcs.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Xml, Version=8.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Xml.8.0.2\lib\net462\System.Security.Cryptography.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.CodePages, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encoding.CodePages.5.0.0\lib\net461\System.Text.Encoding.CodePages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.2\lib\netstandard2.0\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Forms\AddressAddAndEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AddressAddAndEdit.Designer.cs">
+      <DependentUpon>AddressAddAndEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AddressList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AddressList.Designer.cs">
+      <DependentUpon>AddressList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CustomerAddAndEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CustomerAddAndEdit.Designer.cs">
+      <DependentUpon>CustomerAddAndEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CustomerList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CustomerList.Designer.cs">
+      <DependentUpon>CustomerList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UserAddAndEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UserAddAndEdit.Designer.cs">
+      <DependentUpon>UserAddAndEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UserList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UserList.Designer.cs">
+      <DependentUpon>UserList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helpers\ComboBoxHelper.cs" />
+    <Compile Include="Helpers\ExportHelper.cs" />
+    <Compile Include="Helpers\LoginInfoHelper.cs" />
+    <Compile Include="LoginFrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginFrm.Designer.cs">
+      <DependentUpon>LoginFrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainFrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainFrm.Designer.cs">
+      <DependentUpon>MainFrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\PageSize.cs" />
+    <Compile Include="Models\Sex.cs" />
+    <Compile Include="Models\Status.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Forms\AddressAddAndEdit.resx">
+      <DependentUpon>AddressAddAndEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AddressList.resx">
+      <DependentUpon>AddressList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CustomerAddAndEdit.resx">
+      <DependentUpon>CustomerAddAndEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CustomerList.resx">
+      <DependentUpon>CustomerList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UserAddAndEdit.resx">
+      <DependentUpon>UserAddAndEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UserList.resx">
+      <DependentUpon>UserList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginFrm.resx">
+      <DependentUpon>LoginFrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainFrm.resx">
+      <DependentUpon>MainFrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.manifest" />
+    <None Include="Libs\Skins\Calmness.ssk" />
+    <None Include="Libs\Skins\CalmnessColor1.ssk" />
+    <None Include="Libs\Skins\CalmnessColor2.ssk" />
+    <None Include="Libs\Skins\DeepCyan.ssk" />
+    <None Include="Libs\Skins\DeepGreen.ssk" />
+    <None Include="Libs\Skins\DeepOrange.ssk" />
+    <None Include="Libs\Skins\DiamondBlue.ssk" />
+    <None Include="Libs\Skins\DiamondGreen.ssk" />
+    <None Include="Libs\Skins\DiamondOlive.ssk" />
+    <None Include="Libs\Skins\DiamondPurple.ssk" />
+    <None Include="Libs\Skins\DiamondRed.ssk" />
+    <None Include="Libs\Skins\Eighteen.ssk" />
+    <None Include="Libs\Skins\EighteenColor1.ssk" />
+    <None Include="Libs\Skins\EighteenColor2.ssk" />
+    <None Include="Libs\Skins\Emerald.ssk" />
+    <None Include="Libs\Skins\EmeraldColor1.ssk" />
+    <None Include="Libs\Skins\EmeraldColor2.ssk" />
+    <None Include="Libs\Skins\EmeraldColor3.ssk" />
+    <None Include="Libs\Skins\GlassBrown.ssk" />
+    <None Include="Libs\Skins\GlassGreen.ssk" />
+    <None Include="Libs\Skins\GlassOrange.ssk" />
+    <None Include="Libs\Skins\Longhorn.ssk" />
+    <None Include="Libs\Skins\MacOS.ssk" />
+    <None Include="Libs\Skins\Midsummer.ssk" />
+    <None Include="Libs\Skins\MidsummerColor1.ssk" />
+    <None Include="Libs\Skins\MidsummerColor2.ssk" />
+    <None Include="Libs\Skins\MidsummerColor3.ssk" />
+    <None Include="Libs\Skins\mp10.ssk" />
+    <None Include="Libs\Skins\mp10green.ssk" />
+    <None Include="Libs\Skins\mp10maroon.ssk" />
+    <None Include="Libs\Skins\mp10mulberry.ssk" />
+    <None Include="Libs\Skins\mp10pink.ssk" />
+    <None Include="Libs\Skins\mp10purple.ssk" />
+    <None Include="Libs\Skins\MSN.ssk" />
+    <None Include="Libs\Skins\office2007.ssk" />
+    <None Include="Libs\Skins\OneBlue.ssk" />
+    <None Include="Libs\Skins\OneCyan.ssk" />
+    <None Include="Libs\Skins\OneGreen.ssk" />
+    <None Include="Libs\Skins\OneOrange.ssk" />
+    <None Include="Libs\Skins\Page.ssk" />
+    <None Include="Libs\Skins\PageColor1.ssk" />
+    <None Include="Libs\Skins\PageColor2.ssk" />
+    <None Include="Libs\Skins\RealOne.ssk" />
+    <None Include="Libs\Skins\Silver.ssk" />
+    <None Include="Libs\Skins\SilverColor1.ssk" />
+    <None Include="Libs\Skins\SilverColor2.ssk" />
+    <None Include="Libs\Skins\SportsBlack.ssk" />
+    <None Include="Libs\Skins\SportsBlue.ssk" />
+    <None Include="Libs\Skins\SportsCyan.ssk" />
+    <None Include="Libs\Skins\SportsGreen.ssk" />
+    <None Include="Libs\Skins\SportsOrange.ssk" />
+    <None Include="Libs\Skins\SteelBlack.ssk" />
+    <None Include="Libs\Skins\SteelBlue.ssk" />
+    <None Include="Libs\Skins\vista1.ssk" />
+    <None Include="Libs\Skins\vista1_green.ssk" />
+    <None Include="Libs\Skins\Vista2_color1.ssk" />
+    <None Include="Libs\Skins\Vista2_color2.ssk" />
+    <None Include="Libs\Skins\Vista2_color3.ssk" />
+    <None Include="Libs\Skins\Vista2_color4.ssk" />
+    <None Include="Libs\Skins\Vista2_color5.ssk" />
+    <None Include="Libs\Skins\Vista2_color6.ssk" />
+    <None Include="Libs\Skins\Vista2_color7.ssk" />
+    <None Include="Libs\Skins\Warm.ssk" />
+    <None Include="Libs\Skins\WarmColor1.ssk" />
+    <None Include="Libs\Skins\WarmColor2.ssk" />
+    <None Include="Libs\Skins\WarmColor3.ssk" />
+    <None Include="Libs\Skins\Wave.ssk" />
+    <None Include="Libs\Skins\WaveColor1.ssk" />
+    <None Include="Libs\Skins\WaveColor2.ssk" />
+    <None Include="Libs\Skins\XPBlue.ssk" />
+    <None Include="Libs\Skins\XPGreen.ssk" />
+    <None Include="Libs\Skins\XPOrange.ssk" />
+    <None Include="Libs\Skins\XPSilver.ssk" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BLL\BLL.csproj">
+      <Project>{50c49672-030a-4e56-8631-b0c9086a9d3b}</Project>
+      <Name>BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Model\Model.csproj">
+      <Project>{28e1cd6f-91bb-4d58-939f-5a679527d09c}</Project>
+      <Name>Model</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SQLServerDAL\SQLServerDAL.csproj">
+      <Project>{d6a2e5e9-d995-4635-951e-31dbe7d1e20e}</Project>
+      <Name>SQLServerDAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Images\3column.png" />
+    <Content Include="Images\add-circle.png" />
+    <Content Include="Images\add.png" />
+    <Content Include="Images\adjust.png" />
+    <Content Include="Images\arrow-double-left.png" />
+    <Content Include="Images\arrow-double-right.png" />
+    <Content Include="Images\arrow-down-bold.png" />
+    <Content Include="Images\arrow-down.png" />
+    <Content Include="Images\arrow-left-circle.png" />
+    <Content Include="Images\arrow-left.png" />
+    <Content Include="Images\arrow-right-bold.png" />
+    <Content Include="Images\arrow-right-circle.png" />
+    <Content Include="Images\arrow-right.png" />
+    <Content Include="Images\arrow-up-circle.png" />
+    <Content Include="Images\ashbin.png" />
+    <Content Include="Images\attachment.png" />
+    <Content Include="Images\back.png" />
+    <Content Include="Images\bad.png" />
+    <Content Include="Images\bottom.png" />
+    <Content Include="Images\browse.png" />
+    <Content Include="Images\calendar.png" />
+    <Content Include="Images\camera.png" />
+    <Content Include="Images\caps-lock.png" />
+    <Content Include="Images\chart-bar.png" />
+    <Content Include="Images\chart-pie.png" />
+    <Content Include="Images\check-item.png" />
+    <Content Include="Images\close-bold.png" />
+    <Content Include="Images\close.png" />
+    <Content Include="Images\code.png" />
+    <Content Include="Images\column-4.png" />
+    <Content Include="Images\column-horizontal.png" />
+    <Content Include="Images\column-vertical.png" />
+    <Content Include="Images\comment.png" />
+    <Content Include="Images\complete.png" />
+    <Content Include="Images\copy.png" />
+    <Content Include="Images\cry.png" />
+    <Content Include="Images\customer-service.png" />
+    <Content Include="Images\cut.png" />
+    <Content Include="Images\data-view.png" />
+    <Content Include="Images\delete.png" />
+    <Content Include="Images\direction-down-circle.png" />
+    <Content Include="Images\direction-down.png" />
+    <Content Include="Images\direction-left.png" />
+    <Content Include="Images\direction-right.png" />
+    <Content Include="Images\direction-up.png" />
+    <Content Include="Images\discount.png" />
+    <Content Include="Images\download.png" />
+    <Content Include="Images\drag.png" />
+    <Content Include="Images\edit.png" />
+    <Content Include="Images\electronics.png" />
+    <Content Include="Images\elipsis.png" />
+    <Content Include="Images\email.png" />
+    <Content Include="Images\error.png" />
+    <Content Include="Images\explain.png" />
+    <Content Include="Images\export.png" />
+    <Content Include="Images\eye-close.png" />
+    <Content Include="Images\fabulous.png" />
+    <Content Include="Images\favicon.ico" />
+    <Content Include="Images\favorite.png" />
+    <Content Include="Images\file-add.png" />
+    <Content Include="Images\file-common.png" />
+    <Content Include="Images\file-delete.png" />
+    <Content Include="Images\file-open.png" />
+    <Content Include="Images\file.png" />
+    <Content Include="Images\film.png" />
+    <Content Include="Images\filter.png" />
+    <Content Include="Images\folder-close.png" />
+    <Content Include="Images\forward.png" />
+    <Content Include="Images\fullscreen-expand.png" />
+    <Content Include="Images\fullscreen-shrink.png" />
+    <Content Include="Images\good.png" />
+    <Content Include="Images\help.png" />
+    <Content Include="Images\hide.png" />
+    <Content Include="Images\history.png" />
+    <Content Include="Images\home.png" />
+    <Content Include="Images\image-text.png" />
+    <Content Include="Images\import.png" />
+    <Content Include="Images\keyboard-26.png" />
+    <Content Include="Images\keyboard-9.png" />
+    <Content Include="Images\layers.png" />
+    <Content Include="Images\layout.png" />
+    <Content Include="Images\link.png" />
+    <Content Include="Images\loading.png" />
+    <Content Include="Images\lock.png" />
+    <Content Include="Images\map.png" />
+    <Content Include="Images\meh.png" />
+    <Content Include="Images\menu.png" />
+    <Content Include="Images\mic.png" />
+    <Content Include="Images\minus-bold.png" />
+    <Content Include="Images\minus-circle.png" />
+    <Content Include="Images\minus.png" />
+    <Content Include="Images\mobile-phone.png" />
+    <Content Include="Images\modular.png" />
+    <Content Include="Images\more.png" />
+    <Content Include="Images\move.png" />
+    <Content Include="Images\navigation.png" />
+    <Content Include="Images\notification.png" />
+    <Content Include="Images\operation.png" />
+    <Content Include="Images\pad.png" />
+    <Content Include="Images\pdf.png" />
+    <Content Include="Images\picture.png" />
+    <Content Include="Images\pin.png" />
+    <Content Include="Images\play.png" />
+    <Content Include="Images\print.png" />
+    <Content Include="Images\prompt.png" />
+    <Content Include="Images\refresh.png" />
+    <Content Include="Images\run-in.png" />
+    <Content Include="Images\run-up.png" />
+    <Content Include="Images\save.png" />
+    <Content Include="Images\scanning.png" />
+    <Content Include="Images\search.png" />
+    <Content Include="Images\security.png" />
+    <Content Include="Images\select-bold.png" />
+    <Content Include="Images\select.png" />
+    <Content Include="Images\setting.png" />
+    <Content Include="Images\share.png" />
+    <Content Include="Images\sign-out.png" />
+    <Content Include="Images\skip.png" />
+    <Content Include="Images\smile.png" />
+    <Content Include="Images\stop.png" />
+    <Content Include="Images\success.png" />
+    <Content Include="Images\survey.png" />
+    <Content Include="Images\switch.png" />
+    <Content Include="Images\task.png" />
+    <Content Include="Images\telephone-out.png" />
+    <Content Include="Images\telephone.png" />
+    <Content Include="Images\text.png" />
+    <Content Include="Images\time.png" />
+    <Content Include="Images\toggle-left.png" />
+    <Content Include="Images\toggle-right.png" />
+    <Content Include="Images\top.png" />
+    <Content Include="Images\training.png" />
+    <Content Include="Images\unlock.png" />
+    <Content Include="Images\upload.png" />
+    <Content Include="Images\user.png" />
+    <Content Include="Images\warning.png" />
+    <Content Include="Images\work.png" />
+    <Content Include="Images\zoom-in.png" />
+    <Content Include="Images\zoom-out.png" />
+    <Content Include="Libs\IrisSkin4.dll" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

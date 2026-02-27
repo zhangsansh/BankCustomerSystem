@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankCustomerSystem", "BankCustomerSystem\BankCustomerSystem.csproj", "{1286B618-D937-4DDC-A3DA-7F663EC34693}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Model", "Model\Model.csproj", "{28E1CD6F-91BB-4D58-939F-5A679527D09C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLServerDAL", "SQLServerDAL\SQLServerDAL.csproj", "{D6A2E5E9-D995-4635-951E-31DBE7D1E20E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{50C49672-030A-4E56-8631-B0C9086A9D3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DALFactory", "DALFactory\DALFactory.csproj", "{BEF509FD-6A0B-41CB-B978-BEE044C2DE14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBUtility", "DBUtility\DBUtility.csproj", "{9BE3F12A-AEB5-4FDF-93A5-11FB8A723B21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IDAL", "IDAL\IDAL.csproj", "{6D29ADE6-43CB-4FE1-AA9A-6909010DC9A0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1286B618-D937-4DDC-A3DA-7F663EC34693}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1286B618-D937-4DDC-A3DA-7F663EC34693}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1286B618-D937-4DDC-A3DA-7F663EC34693}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1286B618-D937-4DDC-A3DA-7F663EC34693}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28E1CD6F-91BB-4D58-939F-5A679527D09C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28E1CD6F-91BB-4D58-939F-5A679527D09C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28E1CD6F-91BB-4D58-939F-5A679527D09C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28E1CD6F-91BB-4D58-939F-5A679527D09C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6A2E5E9-D995-4635-951E-31DBE7D1E20E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6A2E5E9-D995-4635-951E-31DBE7D1E20E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6A2E5E9-D995-4635-951E-31DBE7D1E20E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6A2E5E9-D995-4635-951E-31DBE7D1E20E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50C49672-030A-4E56-8631-B0C9086A9D3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50C49672-030A-4E56-8631-B0C9086A9D3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50C49672-030A-4E56-8631-B0C9086A9D3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50C49672-030A-4E56-8631-B0C9086A9D3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEF509FD-6A0B-41CB-B978-BEE044C2DE14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEF509FD-6A0B-41CB-B978-BEE044C2DE14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEF509FD-6A0B-41CB-B978-BEE044C2DE14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEF509FD-6A0B-41CB-B978-BEE044C2DE14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BE3F12A-AEB5-4FDF-93A5-11FB8A723B21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BE3F12A-AEB5-4FDF-93A5-11FB8A723B21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BE3F12A-AEB5-4FDF-93A5-11FB8A723B21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BE3F12A-AEB5-4FDF-93A5-11FB8A723B21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D29ADE6-43CB-4FE1-AA9A-6909010DC9A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D29ADE6-43CB-4FE1-AA9A-6909010DC9A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D29ADE6-43CB-4FE1-AA9A-6909010DC9A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D29ADE6-43CB-4FE1-AA9A-6909010DC9A0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
